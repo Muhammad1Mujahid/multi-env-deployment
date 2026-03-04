@@ -1,0 +1,16 @@
+version: '3.3'
+
+services:
+  web:
+    build:
+      context: /vagrant/app
+      dockerfile: Dockerfile
+    image: dev-web-app:latest
+    container_name: dev-web
+    environment:
+      - ENVIRONMENT=development
+      - APP_VERSION=1.0.0-dev
+      - SERVER_IP=192.168.56.10
+    ports:
+      - "8080:80"
+    restart: unless-stopped

@@ -1,0 +1,16 @@
+version: '3.3'
+
+services:
+  web:
+    build:
+      context: /vagrant/app
+      dockerfile: Dockerfile
+    image: staging-web-app:latest
+    container_name: staging-web
+    environment:
+      - ENVIRONMENT=staging
+      - APP_VERSION=1.1.0-beta
+      - SERVER_IP=192.168.56.11
+    ports:
+      - "8080:80"
+    restart: unless-stopped

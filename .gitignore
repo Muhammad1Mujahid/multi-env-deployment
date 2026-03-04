@@ -1,0 +1,183 @@
+# ========================
+# Vagrant
+# ========================
+.vagrant/
+*.log
+.vagrant.d/
+
+# ========================
+# VirtualBox
+# ========================
+*.vdi
+*.vbox
+*.vbox-prev
+*.vbox-tmp
+*.vmdk
+
+# ========================
+# Operating Systems
+# ========================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ========================
+# IDEs & Editors
+# ========================
+# VS Code
+.vscode/
+*.code-workspace
+
+# IntelliJ IDEA / PyCharm / WebStorm
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*.swn
+.*.sw?
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# ========================
+# Docker
+# ========================
+# Don't ignore Dockerfiles or docker-compose.yml
+# But ignore any generated files
+docker-compose.override.yml
+
+# ========================
+# Logs
+# ========================
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ========================
+# Temporary Files
+# ========================
+*.tmp
+*.temp
+*.bak
+*.cache
+*.pid
+*.seed
+*.pid.lock
+
+# ========================
+# Security & Secrets
+# ========================
+# SSH Keys
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+*.ppk
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Secrets
+secrets/
+*.secret
+credentials.json
+
+# ========================
+# Dependencies (if you add them)
+# ========================
+# Node.js
+node_modules/
+package-lock.json
+yarn.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.Python
+
+# Ruby
+*.gem
+.bundle
+vendor/bundle
+
+# ========================
+# Build & Distribution
+# ========================
+dist/
+build/
+*.egg-info/
+.eggs/
+
+# ========================
+# Testing
+# ========================
+.coverage
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# ========================
+# Misc
+# ========================
+# Backup files
+*.backup
+*.old
+
+# macOS metadata
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Archives (usually don't commit these)
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# Large media files (optional - remove if you need to commit them)
+# *.mp4
+# *.avi
+# *.mov
+# *.wmv
+
+# Project specific (add your own)
+# temp/
+# scratch/
+

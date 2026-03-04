@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloud Infrastructure Demo</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚀 Multi-Environment Cloud Demo</h1>
+            <div id="environment-badge" class="badge">Loading...</div>
+        </header>
+
+        <main>
+            <section class="info-card">
+                <h2>Environment Information</h2>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <span class="label">Environment:</span>
+                        <span id="env-name" class="value">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Version:</span>
+                        <span id="app-version" class="value">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Server:</span>
+                        <span id="server-info" class="value">-</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="label">Last Updated:</span>
+                        <span id="timestamp" class="value">-</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="features">
+                <h2>🎯 What This Demonstrates</h2>
+                <div class="feature-grid">
+                    <div class="feature-card">
+                        <div class="icon">🖥️</div>
+                        <h3>Multi-VM Setup</h3>
+                        <p>3 Vagrant VMs running isolated environments</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon">🐳</div>
+                        <h3>Docker Containers</h3>
+                        <p>Containerized deployment with Nginx</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon">⚖️</div>
+                        <h3>Load Balancing</h3>
+                        <p>Production runs 2 containers behind Nginx</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="icon">🔄</div>
+                        <h3>CI/CD Pipeline</h3>
+                        <p>Automated deployment across environments</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="health-check">
+                <h2>🏥 Health Check</h2>
+                <button id="health-btn" onclick="checkHealth()">Check Server Health</button>
+                <div id="health-status" class="status-box"></div>
+            </section>
+
+            <section class="stats">
+                <h2>📊 Request Stats</h2>
+                <button id="stats-btn" onclick="loadStats()">Fetch Stats</button>
+                <div id="stats-display" class="status-box"></div>
+            </section>
+        </main>
+
+        <footer>
+            <p>Built with Vagrant + Docker + Nginx | <a href="https://github.com/yourusername" target="_blank">View on GitHub</a></p>
+        </footer>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
